@@ -19,9 +19,9 @@ We will use the script [packages/shared/scripts/create-new-variant.mjs](https://
 
 This will generate two files: 
 
-- shared/src/variants/your_variant.ts
+- `shared/src/variants/your_variant.ts`
     - This is the code file where you will implement all the logic for your game.
-- shared/src/variants/__tests__/your_variant.test.ts
+- `shared/src/variants/__tests__/your_variant.test.ts`
     - This is where you can add tests for the variant.  Adding tests can be a good way to verify that your code works as expected, and it can help prevent breakages in the future.
 
 
