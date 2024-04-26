@@ -7,7 +7,7 @@ This guide is for creating a new variant from scratch.  Often it can be quicker 
 
 # Step 0: Set up your development environment
 
-Check out the README for instructions on how to set up the development environment.  At a high level, this involves:
+Check out the [README](https://github.com/govariantsteam/govariants/blob/main/README.md) for instructions on how to set up the development environment.  At a high level, this involves:
 
 - Downloading the source with git
 - Pulling in dependencies with yarn
@@ -15,7 +15,11 @@ Check out the README for instructions on how to set up the development environme
 
 # Step 1: Generate boilerplate for the new variant
 
-We will use the script [packages/shared/scripts/create-new-variant.mjs](https://github.com/govariantsteam/govariants/blob/main/packages/shared/scripts/create-new-variant.mjs).  To run it, cd into the shared directory, then run `yarn new-variant your_variant`
+We will use the [new-variant script in shared](https://github.com/govariantsteam/govariants/blob/main/packages/shared/scripts/create-new-variant.mjs):
+
+```
+yarn workspace @ogfcommunity/variants-shared run new-variant
+```
 
 This will generate two files: 
 
