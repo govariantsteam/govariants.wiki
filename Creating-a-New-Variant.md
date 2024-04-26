@@ -46,7 +46,7 @@ This will generate two files:
 
 # Step 3: Define the player ordering
 
-Variants may have a variaty of player orderings.  For example, Chess and Go have 2 players who alternate turns.  In contrast, [F-Go](https://senseis.xmp.net/?FGo) allows both players to play at the same time.  Other variants allow for more than two players.
+Variants may have a variety of player orderings.  For example, Chess and Go have 2 players who alternate turns.  In contrast, [F-Go](https://senseis.xmp.net/?FGo) allows both players to play at the same time.  Other variants allow for more than two players.
 
 In the govariants codebase, it's possible to customize these behaviors using a few different functions.
 
